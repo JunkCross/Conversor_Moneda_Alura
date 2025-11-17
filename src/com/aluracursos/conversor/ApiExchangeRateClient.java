@@ -12,7 +12,7 @@ import java.net.http.HttpResponse;
 public class ApiExchangeRateClient {
 
     // Cambia esto por tu propia API KEY
-    private static final String API_KEY = "9ab86b6a8384a07d12a4099a";
+    private static final String API_KEY = "LA_API_KEY_VA_AQUI";
     private static final String BASE_URL =
             "https://v6.exchangerate-api.com/v6/" + API_KEY + "/pair/";
 
