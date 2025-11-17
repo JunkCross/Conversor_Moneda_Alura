@@ -31,11 +31,14 @@ Proyecto del desafío **ONE - Alura** para practicar:
 
    ```bash
    git clone https://github.com/tu-usuario/conversor-monedas-java.git
-
+    ```
 2. Abrir el proyecto en IntelliJ (o tu IDE favorito).
 
 3. Asegurarte de:
-   - Tener Java 17 instalado.
+   - Tener Java 17 instalado o superior.
    - Agregar la dependencia de Gson (por Maven o .jar en lib).
 4. Configurar tu API Key en `ApiExchangeRateClient.java`:
+    ```
+   private static final String API_KEY = "LA_API_KEY_VA_AQUI";
+   ```
 5. Ejecutar la clase `Main`.
